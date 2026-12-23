@@ -1,0 +1,22 @@
+# Local private / WIP workspace files (kept local, excluded from repo)
+INFRASTRUCTURE.md
+index.html
+media/
+cases/
+release_artifacts/
+
+# Large binary / rendered assets (distributed via GitHub Releases or download_hdri.sh)
+*.blend
+*.blend1
+*.exr
+*.hdr
+*.mp4
+*.mov
+*.usd
+*.usdc
+scenes/*/renders/
+
+# OS & Python caches
+__pycache__/
+*.pyc
+.DS_Store
