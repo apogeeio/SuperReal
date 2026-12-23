@@ -1,5 +1,3 @@
-<img src="assets/icon.svg" width="64" height="64" alt="SuperReal">
-
 # SuperReal
 
 Explicit 3D procedural modeling and physically based path tracing — built in code, aiming for photorealism without shortcuts. No 3D Gaussian Splatting, no point clouds, no video generation.
