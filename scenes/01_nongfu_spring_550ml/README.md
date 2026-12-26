@@ -9,9 +9,9 @@ A 100% explicit, watertight procedural reconstruction of a classic 550 ml Nongfu
 
 | Artifact | Size | Contents |
 | :--- | :---: | :--- |
-| [**nongfu_bottle_550ml_standalone_16k.blend**](https://github.com/apogeeio/SuperReal/releases/latest/download/nongfu_bottle_550ml_standalone_16k.blend) | **368.6 MB** | Self-contained: all 4K textures + 16K CC0 `chinese_garden` HDRI packed. Download, open, press `F12`. |
-| [nongfu_bottle_550ml_lite.blend](https://github.com/apogeeio/SuperReal/releases/latest/download/nongfu_bottle_550ml_lite.blend) | **11.0 MB** | All 4K textures packed; HDRI referenced via `//assets/chinese_garden_16k.exr` (run `./download_hdri.sh` first). |
-| [nongfu_showcase_1080p.mp4](https://github.com/apogeeio/SuperReal/releases/latest/download/nongfu_showcase_1080p.mp4) | **17.7 MB** | 14-second seamless orbital showcase (`1080×1920`, `30 fps`, 420 frames @ `96 spp`). |
+| [**nongfu_bottle_550ml_standalone_16k.blend**](https://github.com/apogeeio/SuperReal/releases/download/v0.1.0-nongfu-spring/nongfu_bottle_550ml_standalone_16k.blend) | **368.6 MB** | Self-contained: all 4K textures + 16K CC0 `chinese_garden` HDRI packed. Download, open, press `F12`. |
+| [nongfu_bottle_550ml_lite.blend](https://github.com/apogeeio/SuperReal/releases/download/v0.1.0-nongfu-spring/nongfu_bottle_550ml_lite.blend) | **11.0 MB** | All 4K textures packed; HDRI referenced via `//assets/chinese_garden_16k.exr` (run `./download_hdri.sh` first). |
+| [nongfu_showcase_1080p.mp4](https://github.com/apogeeio/SuperReal/releases/download/v0.1.0-nongfu-spring/nongfu_showcase_1080p.mp4) | **17.7 MB** | 14-second seamless orbital showcase (`1080×1920`, `30 fps`, 420 frames @ `96 spp`). |
 
 ## Before Opening
 

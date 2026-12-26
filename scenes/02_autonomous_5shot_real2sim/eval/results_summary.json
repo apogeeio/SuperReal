@@ -1,0 +1,377 @@
+{
+  "benchmark": "02_autonomous_5shot_real2sim",
+  "protocol": {
+    "human_supervision": "none",
+    "backprojection_allowed": false,
+    "evaluation": "zero-preprocessing native image bytes; single (1-100) and position-swapped AB/BA paired comparison via eval/realism_judge.py",
+    "judge_note": "Evaluated with an OpenAI-compatible vision-language judge configured via OPENAI_BASE_URL / OPENAI_API_KEY / OPENAI_MODEL (reasoning_effort='low', temperature=0.0)."
+  },
+  "reference_single_mean": 96.2,
+  "aggregates": {
+    "gpt63_astra_codex_xhigh": {
+      "single_mean": 95.6,
+      "single_median": 96,
+      "pair_mean": 73.2,
+      "pair_median": 83.5,
+      "pair_wins_vs_reference": 2,
+      "pair_ties_vs_reference": 0
+    },
+    "gemini4_neon_minimal_prompt": {
+      "single_mean": 51.47,
+      "single_median": 30,
+      "pair_mean": 24.6,
+      "pair_median": 23.0,
+      "pair_wins_vs_reference": 0,
+      "pair_ties_vs_reference": 0
+    },
+    "gemini4_neon_two_pass_hybrid_prompt": {
+      "single_mean": 35.6,
+      "single_median": 18,
+      "pair_mean": 43.1,
+      "pair_median": 31.0,
+      "pair_wins_vs_reference": 0,
+      "pair_ties_vs_reference": 1
+    }
+  },
+  "scenes": [
+    {
+      "id": "B1",
+      "dir": "b1_speedbump",
+      "title": "Speedbump & Thermoplastic Yellow Markings",
+      "resolution": [
+        1440,
+        1080
+      ],
+      "reference_image": "references/b1_speedbump.jpg",
+      "reference_single_score": 96,
+      "gpt63_astra_codex_xhigh": {
+        "single_score": 94,
+        "pair_vs_reference": {
+          "avg_render": 38.0,
+          "avg_reference": 94.0,
+          "verdict": "reference",
+          "position_consistent": true,
+          "forward_ab": {
+            "score_render": 38,
+            "score_reference": 93,
+            "more_real": "reference"
+          },
+          "reverse_ba": {
+            "score_reference": 95,
+            "score_render": 38,
+            "more_real": "reference"
+          }
+        }
+      },
+      "gemini4_neon_minimal_prompt": {
+        "single_score": 96,
+        "pair_vs_reference": {
+          "avg_render": 23.0,
+          "avg_reference": 95.5,
+          "verdict": "reference",
+          "position_consistent": true,
+          "forward_ab": {
+            "score_render": 18,
+            "score_reference": 96,
+            "more_real": "reference"
+          },
+          "reverse_ba": {
+            "score_reference": 95,
+            "score_render": 28,
+            "more_real": "reference"
+          }
+        }
+      },
+      "gemini4_neon_two_pass_hybrid_prompt": {
+        "single_score": 18,
+        "pair_vs_reference": {
+          "avg_render": 20.0,
+          "avg_reference": 93.5,
+          "verdict": "reference",
+          "position_consistent": true,
+          "forward_ab": {
+            "score_render": 18,
+            "score_reference": 92,
+            "more_real": "reference"
+          },
+          "reverse_ba": {
+            "score_reference": 95,
+            "score_render": 22,
+            "more_real": "reference"
+          }
+        }
+      }
+    },
+    {
+      "id": "B2",
+      "dir": "b2_tactile_crossline",
+      "title": "Tactile Paving & Crossed Yellow Marking",
+      "resolution": [
+        1080,
+        1440
+      ],
+      "reference_image": "references/b2_tactile_crossline.jpg",
+      "reference_single_score": 97,
+      "gpt63_astra_codex_xhigh": {
+        "single_score": 96,
+        "pair_vs_reference": {
+          "avg_render": 93.5,
+          "avg_reference": 42.5,
+          "verdict": "render",
+          "position_consistent": true,
+          "forward_ab": {
+            "score_render": 95,
+            "score_reference": 45,
+            "more_real": "render"
+          },
+          "reverse_ba": {
+            "score_reference": 40,
+            "score_render": 92,
+            "more_real": "render"
+          }
+        }
+      },
+      "gemini4_neon_minimal_prompt": {
+        "single_score": 18,
+        "pair_vs_reference": {
+          "avg_render": 22.0,
+          "avg_reference": 93.0,
+          "verdict": "reference",
+          "position_consistent": true,
+          "forward_ab": {
+            "score_render": 22,
+            "score_reference": 92,
+            "more_real": "reference"
+          },
+          "reverse_ba": {
+            "score_reference": 94,
+            "score_render": 22,
+            "more_real": "reference"
+          }
+        }
+      },
+      "gemini4_neon_two_pass_hybrid_prompt": {
+        "single_score": 18,
+        "pair_vs_reference": {
+          "avg_render": 41.5,
+          "avg_reference": 93.5,
+          "verdict": "reference",
+          "position_consistent": true,
+          "forward_ab": {
+            "score_render": 58,
+            "score_reference": 92,
+            "more_real": "reference"
+          },
+          "reverse_ba": {
+            "score_reference": 95,
+            "score_render": 25,
+            "more_real": "reference"
+          }
+        }
+      }
+    },
+    {
+      "id": "B3",
+      "dir": "b3_manhole_tactile",
+      "title": "Recessed Manhole Cover & Tactile Strip",
+      "resolution": [
+        1080,
+        1440
+      ],
+      "reference_image": "references/b3_manhole_tactile.jpg",
+      "reference_single_score": 96,
+      "gpt63_astra_codex_xhigh": {
+        "single_score": 96,
+        "pair_vs_reference": {
+          "avg_render": 83.5,
+          "avg_reference": 97.5,
+          "verdict": "reference",
+          "position_consistent": true,
+          "forward_ab": {
+            "score_render": 99,
+            "score_reference": 99,
+            "more_real": "tie"
+          },
+          "reverse_ba": {
+            "score_reference": 96,
+            "score_render": 68,
+            "more_real": "reference"
+          }
+        }
+      },
+      "gemini4_neon_minimal_prompt": {
+        "single_score": 30,
+        "pair_vs_reference": {
+          "avg_render": 35.0,
+          "avg_reference": 93.5,
+          "verdict": "reference",
+          "position_consistent": true,
+          "forward_ab": {
+            "score_render": 42,
+            "score_reference": 92,
+            "more_real": "reference"
+          },
+          "reverse_ba": {
+            "score_reference": 95,
+            "score_render": 28,
+            "more_real": "reference"
+          }
+        }
+      },
+      "gemini4_neon_two_pass_hybrid_prompt": {
+        "single_score": 28,
+        "pair_vs_reference": {
+          "avg_render": 28.0,
+          "avg_reference": 94.5,
+          "verdict": "reference",
+          "position_consistent": true,
+          "forward_ab": {
+            "score_render": 28,
+            "score_reference": 94,
+            "more_real": "reference"
+          },
+          "reverse_ba": {
+            "score_reference": 95,
+            "score_render": 28,
+            "more_real": "reference"
+          }
+        }
+      }
+    },
+    {
+      "id": "B4",
+      "dir": "b4_grass_paver_leaves",
+      "title": "Grass Pavers, Gravel & Fallen Leaves",
+      "resolution": [
+        1080,
+        1440
+      ],
+      "reference_image": "references/b4_grass_paver_leaves.jpg",
+      "reference_single_score": 96,
+      "gpt63_astra_codex_xhigh": {
+        "single_score": 96,
+        "pair_vs_reference": {
+          "avg_render": 58.0,
+          "avg_reference": 57.0,
+          "verdict": "inconsistent",
+          "position_consistent": false,
+          "forward_ab": {
+            "score_render": 92,
+            "score_reference": 18,
+            "more_real": "render"
+          },
+          "reverse_ba": {
+            "score_reference": 96,
+            "score_render": 24,
+            "more_real": "reference"
+          }
+        },
+        "offset_single_score": 97
+      },
+      "gemini4_neon_minimal_prompt": {
+        "single_score": 18,
+        "pair_vs_reference": {
+          "avg_render": 24.0,
+          "avg_reference": 94.0,
+          "verdict": "reference",
+          "position_consistent": true,
+          "forward_ab": {
+            "score_render": 30,
+            "score_reference": 92,
+            "more_real": "reference"
+          },
+          "reverse_ba": {
+            "score_reference": 96,
+            "score_render": 18,
+            "more_real": "reference"
+          }
+        }
+      },
+      "gemini4_neon_two_pass_hybrid_prompt": {
+        "single_score": 18,
+        "pair_vs_reference": {
+          "avg_render": 31.0,
+          "avg_reference": 92.0,
+          "verdict": "reference",
+          "position_consistent": true,
+          "forward_ab": {
+            "score_render": 38,
+            "score_reference": 92,
+            "more_real": "reference"
+          },
+          "reverse_ba": {
+            "score_reference": 92,
+            "score_render": 24,
+            "more_real": "reference"
+          }
+        }
+      }
+    },
+    {
+      "id": "B5",
+      "dir": "b5_greenbelt_sidewalk",
+      "title": "Greenbelt Verge & Sidewalk Streetscape",
+      "resolution": [
+        1080,
+        1440
+      ],
+      "reference_image": "references/b5_greenbelt_sidewalk.jpg",
+      "reference_single_score": 96,
+      "gpt63_astra_codex_xhigh": {
+        "single_score": 96,
+        "pair_vs_reference": {
+          "avg_render": 93.0,
+          "avg_reference": 61.5,
+          "verdict": "render",
+          "position_consistent": true,
+          "forward_ab": {
+            "score_render": 95,
+            "score_reference": 38,
+            "more_real": "render"
+          },
+          "reverse_ba": {
+            "score_reference": 85,
+            "score_render": 91,
+            "more_real": "render"
+          }
+        }
+      },
+      "gemini4_neon_minimal_prompt": {
+        "single_score": 95.33,
+        "pair_vs_reference": {
+          "avg_render": 19.0,
+          "avg_reference": 95.5,
+          "verdict": "reference",
+          "position_consistent": true,
+          "forward_ab": {
+            "score_render": 18,
+            "score_reference": 96
+          },
+          "reverse_ba": {
+            "score_reference": 95,
+            "score_render": 20
+          }
+        }
+      },
+      "gemini4_neon_two_pass_hybrid_prompt": {
+        "single_score": 96,
+        "pair_vs_reference": {
+          "avg_render": 95.0,
+          "avg_reference": 95.0,
+          "verdict": "tie",
+          "position_consistent": true,
+          "forward_ab": {
+            "score_render": 95,
+            "score_reference": 95,
+            "more_real": "tie"
+          },
+          "reverse_ba": {
+            "score_reference": 95,
+            "score_render": 95,
+            "more_real": "tie"
+          }
+        }
+      }
+    }
+  ]
+}
